@@ -1,0 +1,9 @@
+streamlit>=1.40
+python-dotenv>=1.0
+qdrant-client>=1.10
+llama-index-core>=0.12
+llama-index-vector-stores-qdrant>=0.4
+llama-index-embeddings-huggingface>=0.4
+llama-index-llms-google-genai>=0.1
+sentence-transformers>=3.0
+pytest>=8.0
